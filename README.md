@@ -19,3 +19,5 @@
 [AE2 Guide Book-Ru](https://github.com/DygDyg/ae2guide-ru?tab=readme-ov-file)
 
 [RTF Extension](https://modrinth.com/resourcepack/rtf-extension)
+
+Также советую вместе с переводом добавить мод [Fastlate](https://www.curseforge.com/minecraft/mc-mods/fastlate), чтобы уменьшить время перезагрузки ресурспаков
