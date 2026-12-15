@@ -1,6 +1,7 @@
 Перевод квестов для сборки Liminal Industries - Rescripted. Ссылка на [сборку](https://www.curseforge.com/minecraft/modpacks/liminal-industries-rescripted)
 
 Также есть перевод для:
+
 [Liminal Industries Acension](https://github.com/Delesk1JX/Liminal-Industries-Acension-Ru)
 
 [Liminal Industries](https://github.com/Delesk1JX/Liminal-Industries-Ru)
