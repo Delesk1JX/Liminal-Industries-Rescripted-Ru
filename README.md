@@ -1,4 +1,4 @@
-## Перевод квестов для сборки Liminal Industries - Rescripted. Ссылка на [сборку](https://www.curseforge.com/minecraft/modpacks/liminal-industries-rescripted)
+# Перевод квестов для сборки Liminal Industries - Rescripted. Ссылка на [сборку](https://www.curseforge.com/minecraft/modpacks/liminal-industries-rescripted)
 
 ### Также рекомендую вместе с переводом добавить мод [Fastlate](https://www.curseforge.com/minecraft/mc-mods/fastlate), чтобы уменьшить время перезагрузки ресурспаков
 
